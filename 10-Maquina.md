@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Impresiones en 3D
+title: Maquina CNC
 nav_order: 10
 ---
 
