@@ -44,4 +44,6 @@ Aqui dejare unas imagenes y el video final como evidencia de proceso de nuestra 
 ![Blink1](assets/img/01-publicar/captura-57.HEIC) 
 
 Video final haciendo un rectangulo: 
+
+
 ![Blink1](assets/img/01-publicar/video-22.MP4) 
