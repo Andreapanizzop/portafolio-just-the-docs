@@ -4,6 +4,9 @@ title: Impresiones en 3D
 nav_order: 9
 ---
 
+# Impresiones en 3D
+
+
 En este proyecto, nos toco realizar una serie de impresiones para probar dos tipos de impresoras 3D con el mismo diseño y comparar el resultado. 
 
 

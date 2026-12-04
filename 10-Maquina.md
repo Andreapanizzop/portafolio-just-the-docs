@@ -4,6 +4,7 @@ title: Maquina CNC
 nav_order: 10
 ---
 
+# Maquina CNC
 El proceso de construcción de nuestra máquina CNC fue un poco confuso al principio, principalmente porque no habíamos terminado de leer por completo el documento de instrucciones. Posteriormente nos dimos cuenta de que ahí venía prácticamente explicado paso por paso todo lo que teníamos que hacer para construirla, por lo que tuvimos que regresar a revisar la información y organizarnos para comenzar con el proyecto.
 
 

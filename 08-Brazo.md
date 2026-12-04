@@ -4,6 +4,9 @@ title: Proyecto Brazo Robot
 nav_order: 8
 ---
 
+# Brazo robot
+
+
 Documentación: 
 En este proyecto el reto principal fue construir un brazo robótico desde cero, lo que significó que nosotros mismos tuvimos que diseñar y fabricar cada una de las piezas necesarias para su funcionamiento. A diferencia de otros proyectos en los que utilizamos piezas que ya estaban hechas, en este caso tuvimos que comenzar desde el diseño, utilizando SolidWorks para crear cada una de las partes que conformarían nuestro brazo robot.
 

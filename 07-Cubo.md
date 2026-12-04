@@ -4,6 +4,9 @@ title: Cubo corte laser
 nav_order: 7
 ---
 
+# Cubo corte laser
+
+
 Fotos de mi proceso al hacer mi cubo 
 ![Blink1](assets/img/01-publicar/cubo-01.HEIC) 
 ![Blink1](assets/img/01-publicar/cubo-02.HEIC) 
